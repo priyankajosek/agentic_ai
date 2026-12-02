@@ -31,3 +31,8 @@ htmlcov/
 
 # macOS
 .DS_Store
+
+# Binary and database files (e.g. Chroma vector data)
+*.bin
+*.sqlite3
+*.db
